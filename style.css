@@ -1,0 +1,18 @@
+
+body {
+    text-align: center;
+    background: #faf0e6;
+    font-family: sans-serif;
+}
+
+#btn {
+    padding: 10px 20px;
+    font-size: 18px;
+    margin: 30px;
+}
+
+#result {
+    font-size: 28px;
+    margin-top: 20px;
+    font-weight: bold;
+}
